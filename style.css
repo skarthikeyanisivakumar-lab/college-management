@@ -1,36 +1,21 @@
 body {
-    font-family: Arial;
-    background-color: #e8f0fe;
     text-align: center;
+    background: lightblue;
+    font-family: Arial;
 }
 
 h1 {
     color: darkblue;
 }
 
-.container {
-    background-color: white;
-    width: 400px;
-    margin: 30px auto;
-    padding: 25px;
-    border-radius: 10px;
-}
-
 input {
-    width: 90%;
     padding: 10px;
     margin: 10px;
 }
 
 button {
-    background-color: blue;
-    color: white;
-    padding: 10px 20px;
-    border: none;
-    cursor: pointer;
-}
-
-li {
     padding: 10px;
-    list-style: none;
+    background: blue;
+    color: white;
+    border: none;
 }
